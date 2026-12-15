@@ -1,0 +1,11 @@
+
+streamlit
+groq
+langchain
+langchain-groq
+chromadb
+pypdf
+python-docx
+fastapi
+uvicorn
+python-multipart
