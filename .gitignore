@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets: never upload API keys to GitHub
+.streamlit/secrets.toml
+
+# Local environment files
+.env
+.env.*
+!.env.example
